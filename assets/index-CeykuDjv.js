@@ -14,7 +14,7 @@ Error generating stack: `+e.message+`
   min-height: 100vh;
   background: hsl(185, 41%, 84%);
   display: grid;
-  align-content: start;
+  align-content: center;
   gap: 3rem;
 `,zn=j.img`
   justify-self: center;
