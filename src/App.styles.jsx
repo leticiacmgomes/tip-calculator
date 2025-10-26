@@ -7,7 +7,7 @@ export const AppWrapper = styled.div`
   min-height: 100vh;
   background: hsl(185, 41%, 84%);
   display: grid;
-  align-content: start;
+  align-content: center;
   gap: 3rem;
 `;
 
